@@ -2,6 +2,8 @@
 
 A glossary of terms regarding campaign finance, technology, and Open California.
 
+##### ballot committee
+
 ##### Cal-Access
 
 The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database of campaign finance information and lobby activity.
@@ -10,6 +12,8 @@ The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database o
 
 A specification for the format in which campaign and lobbying data can be digitally transmitted to the Secretary of State as defined by SB 49. It is the basis of [Cal-Access](#cal-access). The current version is 2.01.
 
+##### Captricity
+
 ##### CCDC
 
 [California Civic Data Coalition](http://www.californiacivicdata.org/).
@@ -17,6 +21,8 @@ A specification for the format in which campaign and lobbying data can be digita
 ##### CSV
 
 Comma separated value.
+
+##### D3
 
 ##### dirty data
 
@@ -36,19 +42,34 @@ Extract, transform, load. Referring to pulling data from one source, transformin
 
 ##### GIS
 
+##### IEC
+
+##### jurisdiction
+
 ##### machine-readable
 
 Data in a format readable by a machine. e.g. JSON, XML, CSV.
+
+##### Netfile
+
+##### OCR
+
+##### ODCA
 
 ##### PEC
 
 Public Ethics Commission. Usually referring to a specific city.
 
+##### Socrata
+
 ##### SoS
 
 Secretary of State (of California).
 
+##### swagger
+
+[Specification](http://swagger.io/) for a standard JSON/YAML definition of RESTful APIs.
+
 ##### XML
 
 Extensible markup language.
-
