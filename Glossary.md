@@ -1,0 +1,54 @@
+# Glossary
+
+A glossary of terms regarding campaign finance, technology, and Open California.
+
+##### Cal-Access
+
+The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database of campaign finance information and lobby activity.
+
+##### CALFormat
+
+A specification for the format in which campaign and lobbying data can be digitally transmitted to the Secretary of State as defined by SB 49. It is the basis of Cal-Access. The current version is 2.01.
+
+##### CCDC
+
+[California Civic Data Coalition](http://www.californiacivicdata.org/).
+
+##### CSV
+
+Comma separated value.
+
+##### dirty data
+
+Data which is incomplete or difficult to make sense of for a computer. For example, the entity Hayes Valley Neighborhood Association might be referred to as "HVNA", "Hayes Valley Neighborhood, Association", "Hayes Valley Neighborhood Assoc.", "Association of Hayes Valley Neighborhood". It's difficult for computers to understand that all these names refer to the same entity.
+
+##### dupes
+
+Duplicates, referring to records which appear duplicated even though they refer to the same entity.
+
+##### JSON
+
+Javascript object notation.
+
+##### ETL
+
+Extract, transform, load. Referring to pulling data from one source, transforming it, and loading it into another source.
+
+##### GIS
+
+##### machine-readable
+
+Data in a format readable by a machine. e.g. JSON, XML, CSV.
+
+##### PEC
+
+Public Ethics Commission. Usually referring to a specific city.
+
+##### SoS
+
+Secretary of State (of California).
+
+##### XML
+
+Extensible markup language.
+
