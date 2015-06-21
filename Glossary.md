@@ -8,7 +8,7 @@ The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database o
 
 ##### CALFormat
 
-A specification for the format in which campaign and lobbying data can be digitally transmitted to the Secretary of State as defined by SB 49. It is the basis of [Cal-Access](#Cal-Access). The current version is 2.01.
+A specification for the format in which campaign and lobbying data can be digitally transmitted to the Secretary of State as defined by SB 49. It is the basis of [Cal-Access](#cal-access). The current version is 2.01.
 
 ##### CCDC
 
