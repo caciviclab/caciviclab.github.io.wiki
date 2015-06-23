@@ -32,6 +32,10 @@ Data which is incomplete or difficult to make sense of for a computer. For examp
 
 Duplicates, referring to records which appear duplicated even though they refer to the same entity.
 
+##### FPPC
+
+California Fair Political Practices Commission.
+
 ##### JSON
 
 Javascript object notation.
