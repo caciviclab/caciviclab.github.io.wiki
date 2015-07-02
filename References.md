@@ -21,6 +21,7 @@ Related proposals:
 
 ## Cool Sites of Note
 
+- Open Disclosure user testing report: https://docs.google.com/document/d/1Gvyrh5tv7UVyxQwAGKnoqpp-qc1TxW28G_9OslKfqOw/edit
 - FPPC Form 460 (the form that started it all!): http://www.fppc.ca.gov/forms/rev201208/460.pdf
 - LittleSis (a database of who-knows-who in business and government): http://littlesis.org/
 - CrowdPac (compare candidates' stance on the issues): https://www.crowdpac.com/candidates
