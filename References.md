@@ -4,10 +4,12 @@ Some links to give new folks an idea about what we're building.
 
 ## Campaign finance disclosure examples
 
-- http://opendisclosure.io/
-- http://transparentvoting.com/
-- http://codeforsanjose.com/opendsj/
-- http://openballot.a14n.net/
+- Oakland: http://opendisclosure.io/
+- San Francisco: http://transparentvoting.com/
+- San Jose: http://codeforsanjose.com/opendsj/
+- San Francisco Ballot Measures: http://openballot.a14n.net/
+- Oregon: http://ballot.hackoregon.org/#/
+- 2013 NYC Mayoral Election: http://www.nytimes.com/interactive/2013/03/16/nyregion/how-much-the-nyc-mayoral-candidates-have-raised-and-spent.html
 
 ## Knight News Challenge proposals
 
