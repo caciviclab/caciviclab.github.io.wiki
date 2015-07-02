@@ -25,3 +25,4 @@ Related proposals:
 - LittleSis (a database of who-knows-who in business and government): http://littlesis.org/
 - CrowdPac (compare candidates' stance on the issues): https://www.crowdpac.com/candidates
 - Hey Press (finding relevant journalists): https://www.hey.press/
+- GitHib Wiki for Open Disclosure Oakland: https://github.com/openoakland/opendisclosure/wiki/Welcome
