@@ -18,3 +18,10 @@ Some links to give new folks an idea about what we're building.
 Related proposals:
 - https://www.newschallenge.org/challenge/elections/entries/money-talks
 - https://www.newschallenge.org/challenge/elections/feedback/san-francisco-clout-atlas-combining-lobbying-campaign-finance-and-legislation-data-to-map-political-influence-in-the-city
+
+## Cool Sites of Note
+
+- FPPC Form 460 (the form that started it all!): http://www.fppc.ca.gov/forms/rev201208/460.pdf
+- LittleSis (a database of who-knows-who in business and government): http://littlesis.org/
+- CrowdPac (compare candidates' stance on the issues): https://www.crowdpac.com/candidates
+- Hey Press (finding relevant journalists): https://www.hey.press/
