@@ -20,7 +20,7 @@ A specification for the format in which campaign and lobbying data can be digita
 
 ##### CSV
 
-Comma separated value.
+Comma separated value
 
 ##### D3
 
@@ -59,6 +59,7 @@ Data in a format readable by a machine. e.g. JSON, XML, CSV.
 ##### OCR
 
 ##### ODCA
+Open Disclosure California; our project
 
 ##### PEC
 
@@ -68,7 +69,7 @@ Public Ethics Commission. Usually referring to a specific city.
 
 ##### SoS
 
-Secretary of State (of California).
+Secretary of State (of California)
 
 ##### swagger
 
@@ -76,4 +77,4 @@ Secretary of State (of California).
 
 ##### XML
 
-Extensible markup language.
+Extensible markup language
