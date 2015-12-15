@@ -33,7 +33,7 @@ Wiki         | https://github.com/caciviclab/caciviclab.github.io/wiki
 
 A month ago we had a breakthrough, the frontend is talking to the API. The
 data is still stubbed (faked) but this allows us to see some major updates
-happen.
+happen. Thanks to Tom for making this happen.
 
 
 ## Mockup review
@@ -45,7 +45,8 @@ have latent data costs--some features we don't have data for, or the data is
 hard to get, so they were cut.
 
 Some [annotated mockups][2] have [been posted][3] on the google drive. The design team
-is working on another iteration.
+is working on another iteration. Thanks to Sarah S. for leading the charge on
+this.
 
 
 ## Data pipeline
