@@ -5,4 +5,5 @@ We've submitted a [proposal](https://www.newschallenge.org/challenge/elections/f
 
 Helpful links:
 * [[Technical Overview]] - gives details on the overall app technical design and status.
+* [[Mock-ups]] - example tables and visualizations representing information we want to share with users.
 * [[Branch summary]] - summarizes what each code branch is doing, and where it's at.
