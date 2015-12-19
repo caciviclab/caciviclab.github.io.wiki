@@ -27,3 +27,7 @@ Related proposals:
 - CrowdPac (compare candidates' stance on the issues): https://www.crowdpac.com/candidates
 - Hey Press (finding relevant journalists): https://www.hey.press/
 - GitHib Wiki for Open Disclosure Oakland: https://github.com/openoakland/opendisclosure/wiki/Welcome
+
+## California Election-Specific Resources
+
+- Ballotpedia - 2016 Elections (school boards, municipal & candidate access): https://ballotpedia.org/California_elections,_2016 and for legacy elections https://ballotpedia.org/California_elections,_2015
