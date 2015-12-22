@@ -25,7 +25,7 @@ Form | Purpose | Polling Frequency | Contribution Level
 460 Schedule C | Non-monetary (services/goods) contributions to committee | Semi-annually, or according to pre-election schedule | >= $100
 497 | Contributions to committee | Within 24 hours, if received within 90 days of the election | >= $1000
 496 | Independent expenditures | Within 24 hours, if spent within 90 days of the election | >= $1000
-Schedule D | Committee Expenditures | Semi-annually, or according to pre-election schedule | >= $100
+460 Schedule D | Committee Expenditures | Semi-annually, or according to pre-election schedule | >= $100
 
 To get a comprehensive total of the amount of money raised for any ballot measure, you must include:
 * Form 460, Schedules A (monetary contributions) and C (nonmonetary contributions), for all Primarily Formed and Candidate Controlled committees
