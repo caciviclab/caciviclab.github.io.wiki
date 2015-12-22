@@ -28,13 +28,13 @@ Form | Purpose | Polling Frequency | Contribution Level
 Schedule D | Committee Expenditures | Semi-annually, or according to pre-election schedule | >= $100
 
 To get a comprehensive total of the amount of money raised for any ballot measure, you must include:
--Form 460, Schedules A (monetary contributions) and C (nonmonetary contributions), for all Primarily Formed and Candidate Controlled committees
--Form 497, beginning from the ending period of the last Form 460 that was filed, for all Primarily Formed and Candidate Controlled committees
--Form 460, Schedule D, only expenses in support, and only from committees that are NOT the Primarily Formed or Candidate Controlled committees
--Form 496, only expenses in support, only from committees that are NOT the Primarily Formed or Candidate Controlled committees, and only those beginning from the ending period of the last Form 460 that was filed
+* Form 460, Schedules A (monetary contributions) and C (nonmonetary contributions), for all Primarily Formed and Candidate Controlled committees
+* Form 497, beginning from the ending period of the last Form 460 that was filed, for all Primarily Formed and Candidate Controlled committees
+* Form 460, Schedule D, only expenses in support, and only from committees that are NOT the Primarily Formed or Candidate Controlled committees
+* Form 496, only expenses in support, only from committees that are NOT the Primarily Formed or Candidate Controlled committees, and only those beginning from the ending period of the last Form 460 that was filed
 
 You must remove:
--Form 460, Schedule A, and form 497, when a contribution is made from one Primarily Formed or Candidate Controlled committee to another Primarily Formed or Candidate Controlled committee in support of the same candidate. These could be thought of as "internal transfers," and would be duplicative to include.
+* Form 460, Schedule A, and form 497, when a contribution is made from one Primarily Formed or Candidate Controlled committee to another Primarily Formed or Candidate Controlled committee in support of the same candidate. These could be thought of as "internal transfers," and would be duplicative to include.
 
 
 ## Complexities
