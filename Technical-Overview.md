@@ -68,9 +68,10 @@ Django folks hang out in #disclosure.
 
 ## What data (columns) do we want to pull?
 
-Very much unknown. The role we're having most trouble finding is a subject
-matter expert in the space of campaign finance. Figuring out how to compute
-totals by category at the city level, contest level, and contributor level is
-a current focus of recent meetings.
+See [[Campaign Finance]] for a high-level overview of what relevant data are reported when,
+and [[Campaing Data Formats]] for how that relates to public data feeds.
 
-If you're interested in tackling this problem, join #campaignfinance.
+How to compute totals by category at the city level, contest level, and contributor level
+should be relatively straightforward, given the data descriptions above.
+
+If you're interested in helping to solve this problem, join the #campaignfinance Slack channel.
