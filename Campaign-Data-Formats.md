@@ -22,7 +22,7 @@ Different municipalities may have different formats, but there are two common fo
 
 ### NetFile
 
-
+[Field definitions](https://data.sfgov.org/City-Management-and-Ethics/Campaign-Finance-Data-Key/wygs-cc76)
 
 ### CalAccess
 
