@@ -1,3 +1,8 @@
+Before reviewing data formats, please review the [[California Disclosure Laws for Campaign Finance|Campaign Finance]]. That document defines what must be reported, when, and through which forms. It also discusses the data tables and their expected interactions.
+
+This document describes how to pull data from particular feeds, and reformat it into the data tables above.
+
+
 ## CalFormat
 
 CalFormat is a specification that defines how any Agency may transmit campaign finance data to the Secretary of State. All jurisdictions use the same forms to collect campaign finance data. The only difference between jurisdictions is how (or if) they digitize the data and how they make it accessible to the public. From the calformat spec:
