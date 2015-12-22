@@ -1,46 +1,61 @@
-(Almost) everything you need to know about campaign finance data in California.
+(Almost) everything you need to know about campaign finance data in California
 
 ## Types of Committees
 
-* **Candidate's official committee** - Each candidate has one bank account where money can be spent for a campaign. Even money from the candidates themselves must be contributed into this bank account before being spent.
+Every ballot measure will have committees associated with it. The name of a committee should indicate its type. You can also look at Form 410, the Statement of Organization, which describes the committee's purpose and names its treasurer.
 
-* **Political Action Committee** - Independent organizations, either in support of or opposed to particular candidates, can accept contributions to spend on a campaign. These organizations can be short-lived and specific to particular campaigns, but must declare a candidate affiliation (and whether supporting or opposing).
+* **Candidate Controlled Committee** - At the very least, a person running for office will have one Candidate Controlled Committee, unless that candidate does not plan to spend or raise more than $1,000 total. Each candidate has one bank account where money can be spent for a campaign. Even money from the candidates themselves must be contributed into this bank account before being spent.
 
-* **Independent contributions** - Third-party organizations can also spend money in support or opposition to candidates.
+* **Primarily Formed Committees** - Committees formed, either in support of or opposed to particular candidates, can accept contributions to spend on a campaign. These organizations can be short-lived and specific to particular campaigns, but must declare a candidate affiliation (and whether supporting or opposing).
+
+* **General Purpose Committees** - These can also spend money in support of or opposition to candidates and ballot measures.
+
+* **Ballot Measure Committee** - Any person or group receiving contributions for the qualification, passage or defeat of a ballot measure (such as Props, not candidates). A Primarily Formed Ballot Measure Committee runs the "principal campaign" for or against one or more Props. A General Purpose Ballot Measure Committee is more often formed around "issues" and may support or oppose Props in more than one state or election.
 
 
 ## Reporting Contributions and Expenditures
 
-***All contributions must be reported publicly.*** However, the timing of what is reported when, and whether data is reported once or multiple times, depends on the specific campaign laws.
+***All contributions must be reported publicly.*** The most comprehensive report for contributions and expenditures is the Form 460. However, the timing of what is reported when, and whether data is reported once or multiple times, depends on the specific campaign laws.
 
 Information here was gleaned from the [California Fair Political Practices Commission](http://www.fppc.ca.gov/) [manual for campaign Finance](http://www.fppc.ca.gov/content/dam/fppc/NS-Documents/TAD/Campaign%20Manuals/Final%20Manual%202%20March%202015.pdf) (published in March, 2015) and the [San Diego Ethic Commission](http://www.sandiego.gov/ethics/) [manual for campaigns](http://www.sandiego.gov/ethics/pdf/manuals/candidatemanual_150302.pdf).
 
 Form | Purpose | Polling Frequency | Contribution Level
 -----|---------|-------------------|-------------------
-460 Schedule A | Monetary contributions to committee | Every 3-6 months | > $100
-460 Schedule C | Non-monetary (services/goods) contributions to committee | Every 3-6 months | > $100
-497 | Contributions to committee | Within 24 hours | > $1000
-496 & Schedule D | Expenditures by any committee outside of their declared campaign | Every 3-6 months | > $100
+460 Schedule A | Monetary contributions to committee | Semi-annually, or according to pre-election schedule | >= $100
+460 Schedule C | Non-monetary (services/goods) contributions to committee | Semi-annually, or according to pre-election schedule | >= $100
+497 | Contributions to committee | Within 24 hours, if received within 90 days of the election | >= $1000
+496 | Independent expenditures | Within 24 hours, if spent within 90 days of the election | >= $1000
+Schedule D | Committee Expenditures | Semi-annually, or according to pre-election schedule | >= $100
+
+To get a comprehensive total of the amount of money raised for any ballot measure, you must include:
+-Form 460, Schedules A (monetary contributions) and C (nonmonetary contributions), for all Primarily Formed and Candidate Controlled committees
+-Form 497, beginning from the ending period of the last Form 460 that was filed, for all Primarily Formed and Candidate Controlled committees
+-Form 460, Schedule D, only expenses in support, and only from committees that are NOT the Primarily Formed or Candidate Controlled committees
+-Form 496, only expenses in support, only from committees that are NOT the Primarily Formed or Candidate Controlled committees, and only those beginning from the ending period of the last Form 460 that was filed
+
+You must remove:
+-Form 460, Schedule A, and form 497, when a contribution is made from one Primarily Formed or Candidate Controlled committee to another Primarily Formed or Candidate Controlled committee in support of the same candidate. These could be thought of as "internal transfers," and would be duplicative to include.
+
 
 ## Complexities
 
 ### Some data overlap in time
 
-Forms 497 and 460 A&C overlap; this requires 497 data to be removed when overlapping 460 data arrives:
-  * Items reported via 497 are reported within 24 hours, but are highly incomplete.
-  * Items reported via 460 A&C are reported ~every 3 months during a campaign (6 months outside a campaign), but are complete.
+Form 497 and Form 460 Schedules A & C overlap; this requires 497 data to be removed when overlapping 460 data arrives:
+  * Contributions $1,000 or greater are reported via 497 within 24 hours.
+  * These same contributions are re-reported via 460 A&C ~every 3 months during a campaign (6 months outside a campaign), along with all other contributions $100 or greater and a lump sum for unitemized contributions less than $100.
 
 ### Some data should not be included.
 
 Some items function as "transfers" and should be removed:
-  * Items in 496 & 460 Schedule D can go between known entities for/against a campaign.
+  * Items in 497 & 460 Schedule A can go between known entities for/against a campaign.
 
 
 ### Local Laws may complexify reporting.
 
 To add complexity to things, local municipalities can add their own reporting requirements.
 
-For example, during elections, San Diego requires an additional form 497 report, after the final form 460 report in the few days before the election (presumably to account for any last-minute money that may come in, and avoid undisclosed last-minute floods to campaigns). Like other 497 reports, that money will be accounted for in a later form 460 report, but it needs to be published immediately for timely disclosure (and then purged later).
+For example, during elections, San Diego requires an additional form 497 report to be filed on the Friday before the election, covering through the Wednesday before the election (presumably to account for any last-minute money that may come in, and avoid undisclosed last-minute floods to campaigns). This is outside of any regular reporting on Forms 460 and 497. Like other 497 reports, that money will be accounted for in a later form 460 report, but it needs to be published immediately for timely disclosure (and then purged later).
 
 
 ## An example timeline
