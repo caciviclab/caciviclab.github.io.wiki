@@ -41,7 +41,7 @@ Generic balloting definition for Y/N and multiple-choice ballots, including elec
 #### Feeds
 
 * `/ballot/:ballot_id` - raw ballot info, plus all ballot measures (and choices?)
-* `/ballot/measure/:ballot_measure_id` -ballot measure info & choices
+* `/ballot/measure/:ballot_measure_id` ([Mockup 3](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%205.jpeg)) - ballot measure info & choices
 
 #### Data tables
 
@@ -193,9 +193,9 @@ feeds for querying contribution data by locality, candidate, ballot, etc. This i
 
 * `/city/:city_id` - returns city name, high-level totals of money within the city's election.
 * `/city/:city_id/ballot` - returns the combined contests of all jurisdictions within the city
-* `/referendum/:referendum_id` ([Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%206.jpeg) - contribution totals and contributors, per referendum
-* `/committee/:committee_id` - Metadata & high-level contribution information (ballot measures, localities, etc)
-* `/committee/disclosure/:committee_id` ([Mockup 9](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%208.jpeg)) - Showing contributions to a committee 
+* `/ballot/:ballot_measure_id` ([Mockup 2](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%206.jpeg), [Mockup 3](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%205.jpeg) - contribution totals and contributors, per referendum
+* `/committee/:committee_id`([Mockup 1](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%207.jpeg)) - Metadata & high-level contribution information (ballot measures, localities, etc)
+* `/committee/disclosure/:committee_id` ([Mockup 8](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%208.jpeg)) - Showing contributions to a committee 
 
 #### Data tables
 
