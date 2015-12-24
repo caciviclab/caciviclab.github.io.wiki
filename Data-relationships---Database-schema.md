@@ -22,6 +22,13 @@ Some key ideas:
 * `ballot` is generic for any multiple-choice ballot measure, including elections for offices. This makes connecting money to candidates and any other ballot measure simple.
 * There are many ways to query data based on `locality`. `locality:Jurisdiction` contains `fips_id`, and so is the core linkage system there. Anything else (zip codes, cities, counties, "combined statistical areas" will need to resolve to `fips_id`s
 
+Looking forward:
+* This modular structure may work well with abstracting out components, like:
+   * An app (or set of apps) to implement a Django back-end for the [Voting Information Project Specification](https://vip-specification.readthedocs.org/en/vip5/csv/index.html) or [Popolo Project](http://www.popoloproject.com/)/[Google Civic Information](https://developers.google.com/civic-information/) - having to do with ballots and elections.
+   * An app (or set of apps) that could be shared with the [OpenFEC](https://api.open.fec.gov/developers/) API and [existing tools](https://github.com/18F/openFEC)
+
+
+
 ## Proposed Apps and their feeds/models
 
 ### `ballot` app
@@ -59,6 +66,7 @@ Metadata about ballot measures representing elections
 * `/candidates/ballot/:ballot_id` - all candidate info for a specific ballot
 * `/candidates/measure/:ballot_measure_id` - all candidate info for a specific office
 * `/candidate/:candidate_id` - detailed information on candidate (party, location, history of running for office)
+* `/election/:ballot_id` - all info related to a specific election
 
 #### Data tables
 
@@ -71,7 +79,19 @@ Metadata about ballot measures representing elections
 *Candidate*
 * ID
 * Person:ID
+* Office:ID
 * BallotMeasureChoice:ID (gives jurisdiction)
+
+*Office*
+* ID
+* Jurisdiction:ID
+* Other data
+
+*Election*
+* ID
+* Office:ID
+* BallotMeasureChoice:ID
+
 
 ***
 
