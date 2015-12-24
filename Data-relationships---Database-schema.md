@@ -107,7 +107,7 @@ Different ways to reference localities (cities, states, jurisdictions)
 #### Feeds
 * [`/location/<type>/:locality_id`](http://admin.caciviclab.org/docs/#!/locations/get) - get detailed information about a locality
 * `/locations/inside/<type>/:locality_id` - get all locations (zip, city, etc) found *within* a given locality
-* [`/search/<type>/?q=?`](http://admin.caciviclab.org/docs/#!/search/get) - return all localities of the given type (default: fips)
+* [`/search/<type>/?q=?`](http://admin.caciviclab.org/docs/#!/search/get) ([Mockup 7](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure.jpeg)) - return all localities of the given type (default: fips)
 
 #### Data tables
 
@@ -191,11 +191,14 @@ feeds for querying contribution data by locality, candidate, ballot, etc. This i
 
 #### Feeds
 
-* `/city/:city_id` - returns city name, high-level totals of money within the city's election.
-* `/city/:city_id/ballot` - returns the combined contests of all jurisdictions within the city
-* `/ballot/:ballot_measure_id` ([Mockup 2](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%206.jpeg), [Mockup 3](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%205.jpeg) - contribution totals and contributors, per referendum
-* `/committee/:committee_id`([Mockup 1](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%207.jpeg)) - Metadata & high-level contribution information (ballot measures, localities, etc)
+* `/city/:city_id` ([Mockup 5](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%204.jpeg)) - returns city name, high-level totals of money within the city's election.
+* `/city/:city_id/ballot` ([Mockup 4](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%204.jpeg)) - returns the combined contests of all jurisdictions within the city
+* `/ballot/:ballot_measure_id` ([Mockup 2](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%206.jpeg), [Mockup 3](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%205.jpeg)) - contribution totals and contributors, per referendum
+* `/committee/:committee_id` ([Mockup 1](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%207.jpeg)) - Metadata & high-level contribution information (ballot measures, localities, etc)
 * `/committee/disclosure/:committee_id` ([Mockup 8](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%208.jpeg)) - Showing contributions to a committee 
+
+* * /nearby-elections/<type>/:locality_id - ([Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%202.jpeg)) - nearby elections (do we need this now?)
+
 
 #### Data tables
 
