@@ -69,7 +69,7 @@ Django folks hang out in #disclosure.
 ## What data (columns) do we want to pull?
 
 See [[Campaign Finance]] for a high-level overview of what relevant data are reported when,
-and [[Campaing Data Formats]] for how that relates to public data feeds.
+and [[Campaign Data Formats]] for how that relates to public data feeds.
 
 How to compute totals by category at the city level, contest level, and contributor level
 should be relatively straightforward, given the data descriptions above.
