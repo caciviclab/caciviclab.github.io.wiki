@@ -52,11 +52,13 @@ Extract, transform, load. Referring to pulling data from one source, transformin
 
 ##### machine-readable
 
-Data in a format readable by a machine. e.g. JSON, XML, CSV.
+Data in a format readable by a machine. e.g. JSON, XML, CSV, or even plain text.
 
 ##### Netfile
 
 ##### OCR
+
+Optical character recognition. Usually referring to software to turn images containing text into text, making an image or document [machine-readable](#machine-readable).
 
 ##### ODCA
 Open Disclosure California; our project
