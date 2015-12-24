@@ -71,6 +71,7 @@ Metadata about ballot measures representing elections
 * `/candidates/measure/:ballot_measure_id` - all candidate info for a specific office
 * `/candidate/:candidate_id` - detailed information on candidate (party, location, history of running for office)
 * `/election/:ballot_id` - all info related to a specific election
+* [`/elections/<type>/:locality_id/`](http://admin.caciviclab.org/docs/#!/elections/list) - find all elections in a specific locality (jurisdiction, city, state, PSA, etc.)
 
 #### Data tables
 
@@ -104,8 +105,9 @@ Metadata about ballot measures representing elections
 Different ways to reference localities (cities, states, jurisdictions)
 
 #### Feeds
-* `/location/`
-* `/search/`
+* [`/location/<type>/:locality_id`](http://admin.caciviclab.org/docs/#!/locations/get) - get detailed information about a locality
+* `/locations/inside/<type>/:locality_id` - get all locations (zip, city, etc) found *within* a given locality
+* [`/search/<type>/?q=?`](http://admin.caciviclab.org/docs/#!/search/get) - return all localities of the given type (default: fips)
 
 #### Data tables
 
