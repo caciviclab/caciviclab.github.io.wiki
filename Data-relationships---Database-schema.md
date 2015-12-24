@@ -24,6 +24,8 @@ Some key ideas:
 
 ## Proposed Apps and their feeds/models
 
+***
+
 ### `ballot` app
 Generic balloting definition for Y/N and multiple-choice ballots, including elections
 
@@ -49,6 +51,7 @@ Generic balloting definition for Y/N and multiple-choice ballots, including elec
 + BallotMeasure:ID
 + Text
 
+***
 
 ### `candidate` app
 
@@ -72,6 +75,7 @@ Metadata about ballot measures representing elections
 * Person:ID
 * BallotMeasureChoice:ID (gives jurisdiction)
 
+***
 
 ### `locality` app
 
@@ -115,6 +119,7 @@ Different ways to reference localities (cities, states, jurisdictions)
 + Name
 + Jurisdiction:ID (is this unique?)
 
+***
 
 ### `contributions` app
 
@@ -154,6 +159,7 @@ Raw data for political contributions
 + PeriodStart
 + PeriodEnd
 
+***
 
 ### `disclosure` app
 
