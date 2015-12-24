@@ -4,6 +4,10 @@ A glossary of terms regarding campaign finance, technology, and Open California.
 
 ##### ballot committee
 
+##### ballot measure
+
+See [referendum](#referendum).
+
 ##### Cal-Access
 
 The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database of campaign finance information and lobby activity.
@@ -66,6 +70,14 @@ Open Disclosure California; our project
 ##### PEC
 
 Public Ethics Commission. Usually referring to a specific city.
+
+##### proposition
+
+See [referendum](#referendum).
+
+##### referendum
+
+Measure put to vote by the citizens which if passed, may alter the articles of the jurisdiction's constitution or law.
 
 ##### Socrata
 
