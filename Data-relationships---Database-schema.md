@@ -194,7 +194,8 @@ feeds for querying contribution data by locality, candidate, ballot, etc. This i
 * `/city/:city_id` - returns city name, high-level totals of money within the city's election.
 * `/city/:city_id/ballot` - returns the combined contests of all jurisdictions within the city
 * `/referendum/:referendum_id` -  contribution totals per referendum
-* `/committee/:committee_id` - high-level contribution information (ballot measures, localities, etc)
+* `/committee/:committee_id` - Metadata & high-level contribution information (ballot measures, localities, etc)
+* `/committee/disclosure/:committee_id` ([Mockup 9](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%208.jpeg))- Showing contributions to a committee 
 
 #### Data tables
 
