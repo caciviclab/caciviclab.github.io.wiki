@@ -10,5 +10,5 @@ We've submitted a [proposal](https://www.newschallenge.org/challenge/elections/f
 #### Helpful technical links on app structure:
 * [[Technical Overview]] - gives details on the overall app technical design and status.
 * [[Mock-ups]] - example tables and visualizations representing information we want to share with users.
-* [[Data relationships / Database schema]] - current design for database tables.
+* [[Data relationships / Database schema]] - proposed design for database tables & API endpoints.
 * [[Branch summary]] - summarizes what each code branch is doing, and where it's at.
