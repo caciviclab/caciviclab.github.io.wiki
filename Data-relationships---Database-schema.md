@@ -11,7 +11,7 @@ Each app should expose data feeds limited to that app's scope. For higher-level 
 ### Schema / apps
 
 Below, there are five apps:
-* `ballot` - generic balloting definition for Y/N and multiple-choice ballots (including elections)
+* [`ballot`](#ballot) - generic balloting definition for Y/N and multiple-choice ballots (including elections)
 * `candidate` - metadata about ballot measures that are *elections*, ballot measure choices that are *candidates*
 * `locality` - different ways to reference localities (cities, states, jurisdictions)
 * `contributions` - raw data for political contributions from committees
@@ -23,8 +23,6 @@ Some key ideas:
 * There are many ways to query data based on `locality`. `locality:Jurisdiction` contains `fips_id`, and so is the core linkage system there. Anything else (zip codes, cities, counties, "combined statistical areas" will need to resolve to `fips_id`s
 
 ## Proposed Apps and their feeds/models
-
-***
 
 ### `ballot` app
 Generic balloting definition for Y/N and multiple-choice ballots, including elections
