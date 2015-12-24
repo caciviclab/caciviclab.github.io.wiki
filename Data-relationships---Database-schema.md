@@ -27,11 +27,15 @@ Looking forward:
    * An app (or set of apps) to implement a Django back-end for the [Voting Information Project Specification](https://vip-specification.readthedocs.org/en/vip5/csv/index.html) or [Popolo Project](http://www.popoloproject.com/)/[Google Civic Information](https://developers.google.com/civic-information/) - having to do with ballots and elections.
    * An app (or set of apps) that could be shared with the [OpenFEC](https://api.open.fec.gov/developers/) API and [existing tools](https://github.com/18F/openFEC)
 
+Additional apps (for completion, not listed below):
+* `netfile` - would be great to pull this out (like `calaccess_raw`) as a separate project later; if we can make it a clean, independent Django app now, it would be easy to do so in the future!
+* `zipcode_metro` - again, this could be it's own separate project if we like--perhaps abstract out parts of `locality` above to make a reusable component for CSA/PSA.
 
 
 ## Proposed Apps and their feeds/models
 
 ### `ballot` app
+
 Generic balloting definition for Y/N and multiple-choice ballots, including elections
 
 #### Feeds
