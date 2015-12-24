@@ -14,8 +14,8 @@ Below, there are five apps:
 * [`ballot`](#ballot-app) - generic balloting definition for Y/N and multiple-choice ballots (including elections)
 * [`candidate`](#candidate-app) - metadata about ballot measures that are *elections*, ballot measure choices that are *candidates*
 * [`locality`](#locality-app) - different ways to reference localities (cities, states, jurisdictions)
-* [`contributions`](#contributions-app) - raw data for political contributions from committees
-* [`disclosure`](#disclosure-app) - feeds for querying contribution data by locality, candidate, ballot, etc.
+* [`contributions`](#contributions-app) - raw data for political contributions from committees. This is where most of the back-end work is.
+* [`disclosure`](#disclosure-app) - feeds for querying contribution data by locality, candidate, ballot, etc. This is what the front-end folks will care most about, but will be easy for the back-end folks.
 
 Some key ideas:
 * `disclosure` contains no data; it just `JOIN`s data from other apps and exposes the most important feeds for our app.
@@ -121,7 +121,7 @@ Different ways to reference localities (cities, states, jurisdictions)
 
 ### `contributions` app
 
-Raw data for political contributions
+Raw data for political contributions. This is where most of the back-end work is.
 
 #### Feeds
 
@@ -161,7 +161,7 @@ Raw data for political contributions
 
 ### `disclosure` app
 
-Data for open disclosure
+feeds for querying contribution data by locality, candidate, ballot, etc. This is what the front-end folks will care most about, but will be easy for the back-end folks.
 
 #### Feeds
 
