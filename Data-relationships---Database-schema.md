@@ -197,7 +197,7 @@ feeds for querying contribution data by locality, candidate, ballot, etc. This i
 * `/committee/:committee_id` ([Mockup 1](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%207.jpeg)) - Metadata & high-level contribution information (ballot measures, localities, etc)
 * `/committee/disclosure/:committee_id` ([Mockup 8](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%208.jpeg)) - Showing contributions to a committee 
 
-* * /nearby-elections/<type>/:locality_id - ([Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%202.jpeg)) - nearby elections (do we need this now?)
+* `/nearby-elections/<type>/:locality_id` - ([Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%202.jpeg)) - nearby elections (do we need this now?)
 
 
 #### Data tables
