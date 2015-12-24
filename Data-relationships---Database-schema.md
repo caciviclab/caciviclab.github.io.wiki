@@ -24,7 +24,7 @@ Some key ideas:
 
 Looking forward:
 * This modular structure may work well with abstracting out components, like:
-   * An app (or set of apps) to implement a Django back-end for the [Voting Information Project Specification](https://vip-specification.readthedocs.org/en/vip5/csv/index.html) or [Popolo Project](http://www.popoloproject.com/)/[Google Civic Information](https://developers.google.com/civic-information/) - having to do with ballots and elections.
+   * An app (or set of apps) to implement a Django back-end for the [Voting Information Project Specification](https://vip-specification.readthedocs.org/en/vip5/csv/index.html) or [OpenCivicData / Popolo Project](https://github.com/opencivicdata/python-opencivicdata-django)/[Google Civic Information](https://developers.google.com/civic-information/) - having to do with ballots and elections.
    * An app (or set of apps) that could be shared with the [OpenFEC](https://api.open.fec.gov/developers/) API and [existing tools](https://github.com/18F/openFEC)
 
 Additional apps (for completion, not listed below):
