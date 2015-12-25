@@ -34,75 +34,12 @@ Additional apps (for completion, not listed below):
 
 ## Proposed Apps and their feeds/models
 
-### `ballot` app
-
-Generic balloting definition for Y/N and multiple-choice ballots, including elections
-
-#### Feeds
-
-* `/ballot/:ballot_id` - raw ballot info, plus all ballot measures (and choices?)
-* `/ballot/measure/:ballot_measure_id` ([Mockup 3](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%205.jpeg)) - ballot measure info & choices
-
-#### Data tables
-
-*Ballot/Vote/Contest*
-* ID
-* Jurisdiction:ID
-* Date
-
-*BallotMeasure/Referendum*
-+ ID
-+ Ballot:ID
-+ Text
-
-*BallotMeasureChoice* (if none present, ballot measure is binary)
-+ ID
-+ BallotMeasure:ID
-+ Text
-
-***
-
-### `candidate` app
-
-Metadata about ballot measures representing elections
-
-#### Feeds
-* `/candidates/ballot/:ballot_id` - all candidate info for a specific ballot
-* `/candidates/measure/:ballot_measure_id` - all candidate info for a specific office
-* `/candidate/:candidate_id` - detailed information on candidate (party, location, history of running for office)
-* `/election/:ballot_id` - all info related to a specific election
-* [`/elections/<type>/:locality_id/`](http://admin.caciviclab.org/docs/#!/elections/list) - find all elections in a specific locality (jurisdiction, city, state, PSA, etc.)
-
-#### Data tables
-
-*Person*
-* ID
-* Name
-* PartyAffiliation:ID
-* Contact info
-
-*Candidate*
-* ID
-* Person:ID
-* Office:ID
-* BallotMeasureChoice:ID (gives jurisdiction)
-
-*Office*
-* ID
-* Jurisdiction:ID
-* Other data
-
-*Election*
-* ID
-* Office:ID
-* BallotMeasureChoice:ID
-
-
-***
 
 ### `locality` app
 
 Different ways to reference localities (cities, states, jurisdictions)
+
+Dependencies: None
 
 #### Feeds
 * [`/location/<type>/:locality_id`](http://admin.caciviclab.org/docs/#!/locations/get) - get detailed information about a locality
@@ -145,9 +82,81 @@ Different ways to reference localities (cities, states, jurisdictions)
 
 ***
 
+### `ballot` app
+
+Generic balloting definition for Y/N and multiple-choice ballots, including elections
+
+Dependencies: `localities`
+
+#### Feeds
+
+* `/ballot/:ballot_id` - raw ballot info, plus all ballot measures (and choices?)
+* `/ballot/measure/:ballot_measure_id` ([Mockup 3](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%205.jpeg)) - ballot measure info & choices
+
+#### Data tables
+
+*Ballot/Vote/Contest*
+* ID
+* Jurisdiction:ID
+* Date
+
+*BallotMeasure/Referendum*
++ ID
++ Ballot:ID
++ Text
+
+*BallotMeasureChoice* (if none present, ballot measure is binary)
++ ID
++ BallotMeasure:ID
++ Text
+
+***
+
+### `candidate` app
+
+Metadata about ballot measures representing elections
+
+Dependencies: `locality`, `ballot`
+
+#### Feeds
+* `/candidates/ballot/:ballot_id` - all candidate info for a specific ballot
+* `/candidates/measure/:ballot_measure_id` - all candidate info for a specific office
+* `/candidate/:candidate_id` - detailed information on candidate (party, location, history of running for office)
+* `/election/:ballot_id` - all info related to a specific election
+* [`/elections/<type>/:locality_id/`](http://admin.caciviclab.org/docs/#!/elections/list) - find all elections in a specific locality (jurisdiction, city, state, PSA, etc.)
+
+#### Data tables
+
+*Person*
+* ID
+* Name
+* PartyAffiliation:ID
+* Contact info
+
+*Candidate*
+* ID
+* Person:ID
+* Office:ID
+* BallotMeasureChoice:ID (gives jurisdiction)
+
+*Office*
+* ID
+* Jurisdiction:ID
+* Other data
+
+*Election*
+* ID
+* Office:ID
+* BallotMeasureChoice:ID
+
+
+***
+
 ### `contributions` app
 
 Raw data for political contributions. This is where most of the back-end work is.
+
+Dependencies: `locality`, `ballot`
 
 #### Feeds
 
@@ -194,7 +203,9 @@ Raw data for political contributions. This is where most of the back-end work is
 
 ### `disclosure` app
 
-feeds for querying contribution data by locality, candidate, ballot, etc. This is what the front-end folks will care most about, but will be easy for the back-end folks.
+Feeds for querying contribution data by locality, candidate, ballot, etc. This is what the front-end folks will care most about, but will be easy for the back-end folks.
+
+Dependencies: `locality`, `ballot`, `candidate`, `contributions`, `calaccess_raw`, `netfile_raw`
 
 #### Feeds
 
