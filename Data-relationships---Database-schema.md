@@ -116,32 +116,32 @@ Different ways to reference localities (cities, states, jurisdictions)
 * Name
 
 *Jurisdiction* - no metadata, just a common linkage system for other tables to use.
-+ ID - fips_id
-+ Type (for back-pointing to which table it came from, essentially)
-+ CSA/PSA:ID (is this unique?)
+* ID - fips_id
+* Type (for back-pointing to which table it came from, essentially)
+* CSA/PSA:ID (is this unique?)
 
 *ZipCode*
-+ ID
-+ ZipCode
-+ Jurisdiction:ID (is this unique?)
-+ City:ID (is this unique?)
+* ID
+* ZipCode
+* Jurisdiction:ID (is this unique?)
+* City:ID (is this unique?)
 
 *City*
-+ ID
-+ Name
-+ County:ID (is this unique?) referes to state.
-+ Jurisdiction:ID (is this unique?)
+* ID
+* Name
+* County:ID (is this unique?) referes to state.
+* Jurisdiction:ID (is this unique?)
 
 *County*
-+ ID
-+ Name
-+ State:ID
-+ Jurisdiction:ID (is this unique?)
+* ID
+* Name
+* State:ID
+* Jurisdiction:ID (is this unique?)
 
 *State*
-+ ID
-+ Name
-+ Jurisdiction:ID (is this unique?)
+* ID
+* Name
+* Jurisdiction:ID (is this unique?)
 
 ***
 
@@ -159,29 +159,36 @@ Raw data for political contributions. This is where most of the back-end work is
 #### Data tables
 
 *Forms*
-+ ID
-+ Type (city/county/state)
+* ID
+* Type (city/county/state)
 
 *Committee*
-+ ID
-+ Name
-+ Jurisdiction:ID (can be null)
-+ Contact Info
+* ID
+* Name
+* Jurisdiction:ID (can be null)
+* Contact Info
+
+*Contributor*
+* ID
+* Name
+* Type (can be individual, committee, company, etc)
+* ForeignKey (for entities)
 
 *Contribution*
-+ Form:ID (needed for purging procedure)
-+ PeriodStart (start date of contribution period during which this was received)
-+ PeriodEnd
-+ Amount
-+ Committee:ID
-+ BallotMeasure:ID (refers to jurisdiction)
-+ BallotMeasureChoice:ID (can be null for binary)
-+ Support/Oppose
+* Form:ID (needed for purging procedure)
+* PeriodStart (start date of contribution period during which this was received)
+* PeriodEnd
+* Amount
+* Committee:ID
+* BallotMeasure:ID (refers to jurisdiction)
+* BallotMeasureChoice:ID (can be null for binary)
+* Support/Oppose
+* Contributor:ID
 
-*ReportPeriod*
-+ Ballot:ID (refers to jursidiction)
-+ PeriodStart
-+ PeriodEnd
+*ReportingPeriod*
+* Ballot:ID (refers to jurisdiction)
+* PeriodStart
+* PeriodEnd
 
 ***
 
