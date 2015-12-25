@@ -28,7 +28,7 @@ Looking forward:
    * An app (or set of apps) that could be shared with the [OpenFEC](https://api.open.fec.gov/developers/) API and [existing tools](https://github.com/18F/openFEC)
 
 Additional apps (for completion, not listed below):
-* `netfile` - would be great to pull this out (like `calaccess_raw`) as a separate project later; if we can make it a clean, independent Django app now, it would be easy to do so in the future!
+* `netfile_raw` - would be great to pull this out (like `calaccess_raw`) as a separate project later; if we can make it a clean, independent Django app now, it would be easy to do so in the future!
 * `zipcode_metro` - again, this could be it's own separate project if we like--perhaps abstract out parts of `locality` above to make a reusable component for CSA/PSA.
 
 
