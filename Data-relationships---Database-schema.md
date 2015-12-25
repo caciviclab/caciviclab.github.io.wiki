@@ -192,7 +192,7 @@ feeds for querying contribution data by locality, candidate, ballot, etc. This i
 #### Feeds
 
 * `/city/:city_id` ([Mockup 5](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%204.jpeg)) - returns city name, high-level totals of money within the city's election.
-* `/city/:city_id/ballot` ([Mockup 4](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%204.jpeg)) - returns the combined contests of all jurisdictions within the city
+* `/city/:city_id/ballot` ([Front-end issue #25](https://github.com/caciviclab/disclosure-backend/issues/25)) - returns the combined contests of all jurisdictions within the city
 * `/ballot/:ballot_measure_id` ([Mockup 2](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%206.jpeg), [Mockup 3](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%205.jpeg); [Front-end issue #27](https://github.com/caciviclab/disclosure-backend/issues/27)) - contribution totals and contributors, per referendum
 * `/committee/:committee_id` ([Mockup 1](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%207.jpeg)) - Metadata & high-level contribution information (ballot measures, localities, etc)
 * `/committee/disclosure/:committee_id` ([Mockup 8](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%208.jpeg)) - Showing contributions to a committee 
@@ -201,7 +201,7 @@ feeds for querying contribution data by locality, candidate, ballot, etc. This i
 
 Seems this is best handled by another app, combining ballot & locality and independent of funding. Keeping here for the moment, to avoid adding a new app just for this.
 
-* `/nearby-elections/<type>/:locality_id` - ([Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%202.jpeg); see [Front-end PR #44](https://github.com/caciviclab/disclosure-frontend-alpha/pull/44)) - nearby elections (do we need this now?)
+* `/nearby-elections/<type>/:locality_id` - ([Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%202.jpeg); see [Front-end Issue #26](https://github.com/caciviclab/disclosure-backend/issues/26)) - nearby elections (do we need this now?)
 
 
 #### Data tables
