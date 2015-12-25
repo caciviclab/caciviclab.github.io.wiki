@@ -48,14 +48,14 @@ Dependencies: None
 
 #### Data tables
 
-*[CSA/PSA](https://en.wikipedia.org/wiki/United_States_primary_statistical_area#/media/File:Combined_statistical_areas_of_the_United_States_and_Puerto_Rico_2013.gif)*
-* ID
-* Name
-
-*Jurisdiction* - no metadata, just a common linkage system for other tables to use.
+*Jurisdiction* - The base table. No metadata, just a common linkage system for other tables to use.
 * ID - fips_id
 * Type (for back-pointing to which table it came from, essentially)
 * CSA/PSA:ID (is this unique?)
+
+*[CSA/PSA](https://en.wikipedia.org/wiki/United_States_primary_statistical_area#/media/File:Combined_statistical_areas_of_the_United_States_and_Puerto_Rico_2013.gif)*
+* ID
+* Name
 
 *ZipCode*
 * ID
