@@ -201,7 +201,7 @@ feeds for querying contribution data by locality, candidate, ballot, etc. This i
 
 Seems this is best handled by another app, combining ballot & locality and independent of funding. Keeping here for the moment, to avoid adding a new app just for this.
 
-* `/nearby-elections/<type>/:locality_id` - ([Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%202.jpeg)) - nearby elections (do we need this now?)
+* `/nearby-elections/<type>/:locality_id` - ([Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%202.jpeg); see [Front-end PR #44](https://github.com/caciviclab/disclosure-frontend-alpha/pull/44)) - nearby elections (do we need this now?)
 
 
 #### Data tables
