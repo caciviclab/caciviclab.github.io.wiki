@@ -60,7 +60,30 @@ For example, during elections, San Diego requires an additional form 497 report 
 
 ## An example timeline
 
-[to be added by @andrell81]
+[to be updated by @andrell81]
+
+Taken from [San Diego's Candidate Manual](http://www.sandiego.gov/ethics/pdf/manuals/candidatemanual_150302.pdf)
+
+>For the June 7, 2016, primary election and the November 8, 2016, general election, the most relevant filing deadlines (and applicable reporting periods) are set forth below.
+
+>The candidate’s campaign activities in 2015 are reported on semi-annual campaign statements, as follows:
+
+Period | Form | Reporting Period | Filing Deadline
+-------|------|------------------|----------------
+1st semi-annual period | (Form 460) | 1/1/15 – 6/30/15 | 7/31/15
+2nd semi-annual period (Form 460) | 7/1/15 – 12/31/15 | 2/1/16
+
+>In 2016, candidates participating in the primary election must file three pre-election reports before the primary election, and a semi-annual report after the election, as follows:
+
+Period | Form | Reporting Period | Filing Deadline
+-------|------|------------------|----------------
+1st pre-election period | (Form 460) | 1/1/16 – 3/17/16 | 3/22/16
+2nd pre-election period | (Form 460) | 3/18/16 – 5/21/16 | 5/26/16
+3rd pre-election period* | (Form 497) | 5/22/16 – 6/1/16 | 6/3/16
+1st semi-annual period | (Form 460) | 5/22/16 | 8/1/16
+
+** * = San Diego specific **
+
 
 
 ## Ideas for data tables & data management
