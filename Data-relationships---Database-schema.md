@@ -37,7 +37,7 @@ Additional apps (for completion, not listed below):
 
 ### `locality` app
 
-Different ways to reference localities (cities, states, jurisdictions)
+Different ways to reference localities (precinct, city, county, state, as well as jurisdiction, etc)
 
 Dependencies: None
 
@@ -48,37 +48,58 @@ Dependencies: None
 
 #### Data tables
 
-*Jurisdiction* - The base table. No metadata, just a common linkage system for other tables to use.
-* ID - fips_id
-* Type (for back-pointing to which table it came from, essentially)
-* CSA/PSA:ID (is this unique?)
-
-*[CSA/PSA](https://en.wikipedia.org/wiki/United_States_primary_statistical_area#/media/File:Combined_statistical_areas_of_the_United_States_and_Puerto_Rico_2013.gif)*
+*Locality* - Generic table capable to hold every type of "thing", and give it a unique ID
 * ID
+* LocalityType - type (City, State, etc)
+* LocalityID - foreign key (based on type)
+
+*Precinct* - smallest unit, corresponds to voting area (where do we get these? are they in the data?)
 * Name
+* Number
+* City:ID
+* County:ID
+* State:ID
+* FIPS_ID?
+* Locality:ID
 
-*ZipCode*
-* ID
+*ZipCode* - 41,865 of 'em
 * ZipCode
-* Jurisdiction:ID (is this unique?)
-* City:ID (is this unique?)
+* City:ID
+* County:ID
+* Locality:ID
 
 *City*
 * ID
 * Name
-* County:ID (is this unique?) referes to state.
-* Jurisdiction:ID (is this unique?)
+* County:ID
+* State:ID
+* FIPS_ID
+* Locality:ID
 
 *County*
 * ID
 * Name
 * State:ID
-* Jurisdiction:ID (is this unique?)
+* FIPS_ID
+* Locality:ID
 
 *State*
+* ID (FIPS ID)
+* Name
+* Locality:ID
+
+*Jurisdiction* - Represents a jurisdiction under the state level, could be county, city, maybe other things (township, borough, region, etc.)
 * ID
 * Name
-* Jurisdiction:ID (is this unique?)
+* Type
+* TypeID - City:ID, County:ID, etc. (based on Type)
+* Locality:ID
+
+*PSA* - [Primary Statistical Area](https://en.wikipedia.org/wiki/United_States_primary_statistical_area#/media/File:Combined_statistical_areas_of_the_United_States_and_Puerto_Rico_2013.gif) - 572 of 'em, nice way to aggregate data.
+* ID
+* Name
+* ZipCode
+* Locality:ID
 
 ***
 
@@ -95,20 +116,21 @@ Dependencies: `localities`
 
 #### Data tables
 
-*Ballot/Vote/Contest*
-* ID
-* Jurisdiction:ID
+*Ballot/Vote/Contest* - A voter's ballot, containing all the BallotItems that the voter will vote on in the voting booth on an election day.
+* Locality:ID
 * Date
 
-*BallotMeasure/Referendum*
+*[BallotMeasure](https://en.wikipedia.org/wiki/Initiatives_and_referendums_in_the_United_States#Types_of_initiatives_and_referendums)* also called contest, initiative, referendum, proposition; a single item on the ballot.
 + ID
 + Ballot:ID
 + Text
 
-*BallotMeasureChoice* (if none present, ballot measure is binary)
+*BallotMeasureChoice* (if ballot measure is binary, you'll have two. You should never have more than one)
 + ID
 + BallotMeasure:ID
 + Text
++ Pro_statement
++ Con_statement
 
 ***
 
@@ -131,6 +153,7 @@ Dependencies: `locality`, `ballot`
 * ID
 * Name
 * PartyAffiliation:ID
+* Locality:ID
 * Contact info
 
 *Candidate*
@@ -141,10 +164,10 @@ Dependencies: `locality`, `ballot`
 
 *Office*
 * ID
-* Jurisdiction:ID
+* Locality:ID
 * Other data
 
-*Election*
+*[Election](https://en.wikipedia.org/wiki/Election)* - 
 * ID
 * Office:ID
 * BallotMeasureChoice:ID
