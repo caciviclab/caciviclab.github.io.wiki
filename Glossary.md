@@ -2,11 +2,17 @@
 
 A glossary of terms regarding campaign finance, technology, and Open California.
 
+##### Ballot
+
+The piece of paper, containing [ballot measures](#ballot-measure), that a voter fills out on a specific day for a specific [locality](#locality).
+
 ##### ballot committee
 
 ##### ballot measure
 
 See [referendum](#referendum).
+
+Proposal: a ballot measure is any item within a ballot. It can be a [referendum](#referendum) or a [candidate](#candidate)
 
 ##### Cal-Access
 
@@ -15,6 +21,10 @@ The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database o
 ##### CALFormat
 
 A specification for the format in which campaign and lobbying data can be digitally transmitted to the Secretary of State as defined by SB 49. It is the basis of [Cal-Access](#cal-access). The current version is 2.01.
+
+##### Candidate
+
+A person who is running for a specific office, in a specific [election](#election), on a specific [ballot](#ballot).
 
 ##### Captricity
 
@@ -36,6 +46,10 @@ Data which is incomplete or difficult to make sense of for a computer. For examp
 
 Duplicates, referring to records which appear duplicated even though they refer to the same entity.
 
+##### Election
+
+A contest for a specific office in a specific committee.
+
 ##### FPPC
 
 California Fair Political Practices Commission.
@@ -52,7 +66,9 @@ Extract, transform, load. Referring to pulling data from one source, transformin
 
 ##### IEC
 
-##### jurisdiction
+##### Locality
+
+Encapsulates any type of geographic area: precinct, city, county, state, PSA, zip code, etc.
 
 ##### machine-readable
 
