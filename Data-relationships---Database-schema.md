@@ -49,9 +49,7 @@ Dependencies: None
 #### Data tables
 
 *Locality* - Generic table capable to hold every type of "thing", and give it a unique ID
-* ID
-* LocalityType - type (City, State, etc)
-* LocalityID - foreign key (based on type)
+* ID - some globally unique ID (could be FIPS, could be arbitrary)
 
 *Precinct* - smallest unit, corresponds to voting area (where do we get these? are they in the data?)
 * Name
@@ -88,13 +86,6 @@ Dependencies: None
 * Name
 * Locality:ID
 
-*Jurisdiction* - Represents a jurisdiction under the state level, could be county, city, maybe other things (township, borough, region, etc.)
-* ID
-* Name
-* Type
-* TypeID - City:ID, County:ID, etc. (based on Type)
-* Locality:ID
-
 *PSA* - [Primary Statistical Area](https://en.wikipedia.org/wiki/United_States_primary_statistical_area#/media/File:Combined_statistical_areas_of_the_United_States_and_Puerto_Rico_2013.gif) - 572 of 'em, nice way to aggregate data.
 * ID
 * Name
@@ -111,6 +102,8 @@ Dependencies: `localities`
 
 #### Feeds
 
+* `/ballot/?date=????/??/??` - all ballots for a specific date.
+* `/ballot/:locality_id` - all elections for a specific location.
 * `/ballot/:ballot_id` - raw ballot info, plus all ballot measures (and choices?)
 * `/ballot/measure/:ballot_measure_id` ([Mockup 3](https://github.com/caciviclab/disclosure-backend/blob/master/mockups/odca-mobile-09-ballot_measure%205.jpeg)) - ballot measure info & choices
 
