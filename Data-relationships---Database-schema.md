@@ -18,7 +18,7 @@ Below, there are five apps:
 * [`disclosure`](#disclosure-app) - feeds for querying contribution data by locality, candidate, ballot, etc. This is what the front-end folks will care most about, but will be easy for the back-end folks; uses `locality`, `ballot`, `candidate`, and `contributions` apps
 
 Some key ideas:
-* `disclosure` contains no data; it just `JOIN`s data from other apps and exposes the most important feeds for our app.
+* `disclosure` contains no data; it just `JOIN`s data from other apps and exposes the most important feeds for our app. We should keep as *few* feeds in `disclosure` as necessary--avoid bloat! 
 * `ballot` is generic for any multiple-choice ballot measure, including elections for offices. This makes connecting money to candidates and any other ballot measure simple.
 * There are many ways to query data based on `locality`. `locality:Jurisdiction` contains `fips_id`, and so is the core linkage system there. Anything else (zip codes, cities, counties, "combined statistical areas" will need to resolve to `fips_id`s
 
