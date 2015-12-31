@@ -29,7 +29,7 @@ Looking forward:
 
 Additional apps (for completion, not listed below):
 * `netfile_raw` - would be great to pull this out (like `calaccess_raw`) as a separate project later; if we can make it a clean, independent Django app now, it would be easy to do so in the future!
-* `zipcode_metro` - again, this could be it's own separate project if we like--perhaps abstract out parts of `locality` above to make a reusable component for CSA/PSA.
+* `zipcode_metro_raw` - again, this could be it's own separate project if we like--perhaps abstract out parts of `locality` above to make a reusable component for CSA/PSA.
 
 
 ## Proposed Apps and their feeds/models
