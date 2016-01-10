@@ -110,6 +110,9 @@ Optical character recognition. Usually referring to software to turn images cont
 ##### ODCA
 Open Disclosure California; our project
 
+##### Open California
+
+See [California Civic Lab](#california-civic-lab).
 ##### PAC
 ##### PEC
 
