@@ -2,7 +2,7 @@
 
 A glossary of terms regarding campaign finance, technology, and Open California.
 
-##### Ballot
+##### ballot
 
 The piece of paper, containing [ballot measures](#ballot-measure), that a voter fills out on a specific day for a specific [locality](#locality).
 
@@ -22,7 +22,7 @@ The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database o
 
 A specification for the format in which campaign and lobbying data can be digitally transmitted to the Secretary of State as defined by SB 49. It is the basis of [Cal-Access](#cal-access). The current version is 2.01.
 
-##### Candidate
+##### candidate
 
 A person who is running for a specific office, in a specific [election](#election), on a specific [ballot](#ballot).
 
@@ -46,7 +46,7 @@ Data which is incomplete or difficult to make sense of for a computer. For examp
 
 Duplicates, referring to records which appear duplicated even though they refer to the same entity.
 
-##### Election
+##### election
 
 A contest for a specific office in a specific committee.
 
@@ -66,7 +66,7 @@ Extract, transform, load. Referring to pulling data from one source, transformin
 
 ##### IEC
 
-##### Locality
+##### locality
 
 Encapsulates any type of geographic area: precinct, city, county, state, PSA, zip code, etc.
 
