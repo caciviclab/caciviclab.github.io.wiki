@@ -1,6 +1,6 @@
 # Glossary
 
-A glossary of terms regarding campaign finance, technology, and Open California.
+A glossary of terms regarding campaign finance, technology, and CA Civic Lab.
 
 ##### adjustments
 ##### advocacy group
@@ -22,6 +22,10 @@ Proposal: a ballot measure is any item within a ballot. It can be a [referendum]
 The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database of campaign finance information and lobby activity.
 
 ##### calendar year
+##### California Civic Lab
+
+The full name of our organization.
+
 ##### CALFormat
 
 A specification for the format in which campaign and lobbying data can be digitally transmitted to the Secretary of State as defined by SB 49. It is the basis of [Cal-Access](#cal-access). The current version is 2.01.
