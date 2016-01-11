@@ -11,6 +11,8 @@ The piece of paper, containing [ballot measures](#ballot-measure), that a voter 
 
 ##### ballot committee
 
+According to the SoS, ballot measure committees are committees receiving money for promoting or defeating an initiative, referendum, recall petition, or any measure which has qualified for the ballot. See "How Is A Measure Committee Required To Use Its Funds?" in [this document](http://www.sos.ca.gov/campaign-lobbying/campaign-disclosure-and-requirements/campaign-filing-requirements/ballot-measure-committees-campaign-and-registration-requirements/).
+
 ##### ballot measure
 
 See [referendum](#referendum).
@@ -39,6 +41,8 @@ A person who is running for a specific office, in a specific [election](#electio
 ##### candidate-controlled committees
 ##### Captricity
 
+A private company providing services to people or companies involved in some aspects of campaign finance management or reporting.
+
 ##### CCDC
 
 [California Civic Data Coalition](http://www.californiacivicdata.org/).
@@ -47,15 +51,23 @@ A person who is running for a specific office, in a specific [election](#electio
 ##### contributor
 ##### county
 
+One of the 58 administrative divisions of the State of California. Counties are mostly responsible for health services and the management of jails, foster care for children, and Sheriffs and have jurisdiction over land outside of any city boundary. Elections to the Boards of Supervisors of the counties are under the jurisdiction of the State Elections Code.
+
 ##### CSV
 
-Comma separated value
+Comma Separated Value. A machine-readable text format. It is often problematic because commas inside data fields may not be properly escaped.
 
 ##### D3
+
+A JavaScript-based data visualization package. See http://d3js.org/ for more details.
 
 ##### dirty data
 
 Data which is incomplete or difficult to make sense of for a computer. For example, the entity Hayes Valley Neighborhood Association might be referred to as "HVNA", "Hayes Valley Neighborhood, Association", "Hayes Valley Neighborhood Assoc.", "Association of Hayes Valley Neighborhood". It's difficult for computers to understand that all these names refer to the same entity.
+
+##### disambiguate
+
+To disambiguate a value is to link the value to others which are logically equal, despite text differences in the values. See "dirty data" above.
 
 ##### disclosure
 ##### doorhanger
@@ -74,22 +86,40 @@ Extract, transform, load. Referring to pulling data from one source, transformin
 
 ##### expenditure
 ##### filer
+
+A person or entity that is obligated or has been obligated to file information with the FPPC.
+
 ##### FPPC
 
-California Fair Political Practices Commission.
+California Fair Political Practices Commission. Established by the Political Reform Act of 1974, the [FPPC](http://www.fppc.ca.gov/about-fppc/organization-and-responsibilities.html) has five members and is set up in such a way that it may be non-partisan in its activities. The Chair hires staff to help support the mission of the Commission.
 
 ##### GIS
+
+Geographic Information Systems. GIS software will take a base of geographic information, a map, and add "themes" onto the map. Thus GIS is also called "thematic mapping". For example, one may have a map of Fresno. One can then show the electricity usage per neighborhood and the number of shade trees in these neighborhoods. These are both "themes" that can be applied to the map. One may learn interesting or surprising things by finding themes that have a geographical correlation.
+
 ##### homemaker
+
+A person who is self-employed, presumably in their own home. This is a common value for "Occupation" on FPPC forms. It may be an interesting exercise to determine how the interests of a person who is listed as a "homemaker" might be related to the political or economic interests of the person's spouse, other members of their family, or their social networks.
+
 ##### IEC
+
+See "Independent Expenditure Committee".
+
 ##### in-kind contribution
+
+A contribution to a candidate or a committee that is not in money. Examples of in-kind contributions are catering services, office supplies, or even transportation services via a private jet.
+
 ##### independent expenditure
 ##### independent expenditure committee
 ##### itemized contribution
 ##### JSON
 
-Javascript object notation.
+JavaScript Object Notation. See http://json.org for more information.
 
 ##### jurisdiction
+
+The "area of concern" or "bailiwick" of an agency or officeholder. A jurisdiction may be a geography (eg the State of California, the City of Santa Cruz), or it may relate to an activity. For example, the State Insurance Commissioner has jurisdiction over the sale of insurance in California.
+
 ##### lobbyist
 ##### locality
 
@@ -102,6 +132,9 @@ Data in a format readable by a machine. e.g. JSON, XML, CSV, or even plain text.
 ##### mailer
 ##### mailhouse
 ##### Netfile
+
+A private company providing services to people or companies involved in some aspects of campaign finance management or reporting.
+ 
 ##### non-itemized contribution
 ##### OCR
 
@@ -137,6 +170,8 @@ Measure put to vote by the citizens which if passed, may alter the articles of t
 ##### self funded
 ##### small contribution
 ##### Socrata
+
+A private company providing services to people or companies involved in some aspects of campaign finance management or reporting.
 
 ##### SoS
 
