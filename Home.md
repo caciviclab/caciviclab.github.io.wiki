@@ -12,3 +12,6 @@ We've submitted a [proposal](https://www.newschallenge.org/challenge/elections/f
 * [[Mock-ups]] - example tables and visualizations representing information we want to share with users.
 * [[Data relationships / Database schema]] - proposed design for database tables & API endpoints.
 * [[Branch summary]] - summarizes what each code branch is doing, and where it's at.
+
+#### Helpful links for getting involved:
+* [[On-boarding a new city]] - How to get your city data added to the app.
