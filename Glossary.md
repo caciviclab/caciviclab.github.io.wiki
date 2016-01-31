@@ -146,6 +146,11 @@ Open Disclosure California; our project
 ##### Open California
 
 See [California Civic Lab](#california-civic-lab).
+
+##### Office Election
+
+An office up for election e.g. San Francisco 2015 Election for Mayor. This term was created by CA Civic Lab.
+
 ##### PAC
 ##### PEC
 
