@@ -13,11 +13,13 @@ The piece of paper, containing [ballot measures](#ballot-measure), that a voter 
 
 According to the SoS, ballot measure committees are committees receiving money for promoting or defeating an initiative, referendum, recall petition, or any measure which has qualified for the ballot. See "How Is A Measure Committee Required To Use Its Funds?" in [this document](http://www.sos.ca.gov/campaign-lobbying/campaign-disclosure-and-requirements/campaign-filing-requirements/ballot-measure-committees-campaign-and-registration-requirements/).
 
+##### ballot item
+
+Any single item or contest on a ballot e.g. Candidate for Mayor or Proposition F.
+
 ##### ballot measure
 
 See [referendum](#referendum).
-
-Proposal: a ballot measure is any item within a ballot. It can be a [referendum](#referendum) or a [candidate](#candidate)
 
 ##### Cal-Access
 
