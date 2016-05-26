@@ -21,6 +21,10 @@ Any single item or contest on a ballot e.g. Candidate for Mayor or Proposition F
 
 See [referendum](#referendum).
 
+##### benefactor
+
+An individual or entity that contributes to a committee.
+
 ##### Cal-Access
 
 The [California Cal-Access database](http://cal-access.ss.ca.gov/). A database of campaign finance information and lobby activity.
