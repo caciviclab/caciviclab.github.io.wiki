@@ -31,3 +31,4 @@ Related proposals:
 ## California Election-Specific Resources
 
 - Ballotpedia - 2016 Elections (school boards, municipal & candidate access): https://ballotpedia.org/California_elections,_2016 and for legacy elections https://ballotpedia.org/California_elections,_2015
+- California Civic Data Coalition - Every file in the CAL-ACCESS database: http://calaccess.californiacivicdata.org/files/
