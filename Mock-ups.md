@@ -20,4 +20,6 @@
 [![Mockup 5](https://github.com/caciviclab/disclosure-backend/blob/develop/mockups/ODCA-12sm-LocalCandidate-5-Candidate-page.png)](https://github.com/caciviclab/disclosure-backend/blob/develop/mockups/ODCA-12-LocalCandidate-5-Candidate-page.png)
 [![Mockup 6](https://github.com/caciviclab/disclosure-backend/blob/develop/mockups/ODCA-12sm-LocalCandidate-6-Contributions.png)](https://github.com/caciviclab/disclosure-backend/blob/develop/mockups/ODCA-12-LocalCandidate-6-Contributions.png)
 
+
+***
 Obsolete mock-ups can be found here: https://github.com/caciviclab/disclosure-backend/tree/master/mockups 
