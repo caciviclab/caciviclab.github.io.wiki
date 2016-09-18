@@ -7,10 +7,6 @@
 
 [Desktop-2-search-and-validation-errors](https://cloud.githubusercontent.com/assets/6467815/18463188/0cc21c26-793d-11e6-96f5-b3c99e3b9a77.png)
 
-![sm-desktop-3-local_list-standard-reducedscope](https://cloud.githubusercontent.com/assets/6467815/18463165/05610ef6-793d-11e6-9144-cf37361a6f30.png)
-
-[Desktop-3-local_list-standard-reducedscope](https://cloud.githubusercontent.com/assets/6467815/18463180/0c5df728-793d-11e6-9ddc-0118d0e91bc8.png) (In case we need to reduce the scope)
-
 ![sm-desktop-candidate-4-local_list-all-candidates](https://cloud.githubusercontent.com/assets/6467815/18463163/055f4d32-793d-11e6-8bcd-806625fbd337.png)
 
 [Desktop-candidate-4-local_list-all-candidates](https://cloud.githubusercontent.com/assets/6467815/18463181/0c5f0e7e-793d-11e6-82c1-0998e1b89e3f.png)
