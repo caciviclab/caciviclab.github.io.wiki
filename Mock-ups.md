@@ -5,7 +5,7 @@
 
 ***
 
-## Desktop Flow
+## Desktop Flow - V16
 ![sm-desktop-1-home](https://cloud.githubusercontent.com/assets/6467815/18463160/054bd55e-793d-11e6-8cff-a152645b3f62.png)
 
 [Desktop-1-Home](https://cloud.githubusercontent.com/assets/6467815/18463178/0c3f57c8-793d-11e6-9b1d-799d10864775.png)
@@ -26,7 +26,7 @@
 
 [Desktop-measure-5-iec details page](https://cloud.githubusercontent.com/assets/6467815/18463179/0c5ddf18-793d-11e6-9ae2-81e45c1a7e9e.png)
 
-## Mobile Flow
+## Mobile Flow - V16
 
 ![sm-mobile-1-home](https://cloud.githubusercontent.com/assets/6467815/18463166/05790d9e-793d-11e6-859d-54243327fba8.png)
 
